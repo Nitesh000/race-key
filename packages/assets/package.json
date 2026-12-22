@@ -13,9 +13,9 @@
     "@race-key/shared": "workspace:*",
     "@twemoji/svg": "^15.0.0",
     "@types/node": "^22.15.0",
-    "eslint": "^10.12.0",
+    "eslint": "^10.17.0",
     "svgo": "^4.1.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   },
   "exports": {
